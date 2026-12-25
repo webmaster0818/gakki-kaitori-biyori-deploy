@@ -245,4 +245,4 @@
 :HL["https://t.felmat.net/fmimg/A11184N.L154254D.O138027B","image"]
 :HL["https://t.felmat.net/fmimg/A11184N.J154252S.O138027B","image"]
 :HL["https://t.felmat.net/fmimp/A11184N.11542509.O138027B","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"articles","param":null,"prefetchHints":0,"slots":{"children":{"name":"koto-gakki-kaitori","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"slwpwm_sjGtGgW9IJ4PX4"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"articles","param":null,"prefetchHints":0,"slots":{"children":{"name":"koto-gakki-kaitori","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"0EfFL8Kx3CJrLFUlf194V"}

@@ -246,4 +246,4 @@
 :HL["/images/services/hikakaku.webp","image"]
 :HL["/images/services/tifana.webp","image"]
 :HL["/images/services/uriel.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"slwpwm_sjGtGgW9IJ4PX4"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"0EfFL8Kx3CJrLFUlf194V"}
